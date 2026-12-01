@@ -1,9 +1,9 @@
 # zion-ai-lead-scoring
-Zion AI Lead Scoring — AI lead scoring and prioritization. Part of the Zion Tech Group app network.
+Zion AI Lead Scoring is part of the Zion Tech Group app network.
 
-- 📐 Live app: https://lead-scoring.ziontechgroup.com
+The scoring interface is temporarily unavailable. The [public status page](https://lead-scoring.ziontechgroup.com/) offers the [free online Discovery questionnaire](https://ziontechgroup.com/discovery/) and the [apps catalog](https://ziontechgroup.com/apps/). [Issue #1](https://github.com/Zion-support/zion-ai-lead-scoring/issues/1) tracks recovery of the original scoring interface.
+
 - 💼 Plans & pricing: https://ziontechgroup.com/en/plans/
-- 📞 Discovery call: https://ziontechgroup.com/discovery/
 
 ## Zion App Network (related apps)
 - [zion-ai-email-marketing-pro](https://github.com/Zion-support/zion-ai-email-marketing-pro) — https://email-marketing.ziontechgroup.com
